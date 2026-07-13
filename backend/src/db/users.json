@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "1e1658ad-4ad0-4abf-be54-675ed14c2e2b",
+      "name": "Fiza Tariq",
+      "email": "fizatariq953@gmail.com",
+      "passwordHash": "$2a$12$YFgrF0MY1HLgnCK9hN6sUeDE7poI/nApKablgEXIHFEm6MfDhi7yq",
+      "createdAt": "2026-04-18T16:15:59.767Z"
+    },
+    {
+      "id": "95e4b981-dbca-4ab5-8836-6effec50fc6e",
+      "name": "Xenkora Technologies",
+      "email": "xenkoratechnologies@gmail.com",
+      "passwordHash": "$2a$12$A.TiiI4xOOwCKdBTSNKWg.evBR/gIcXXynJxkYATIEaDn8wC0eWE.",
+      "createdAt": "2026-07-06T17:26:17.912Z"
+    }
+  ]
+}
